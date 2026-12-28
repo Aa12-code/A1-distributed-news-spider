@@ -1,0 +1,7 @@
+requests
+pandas
+pymysql
+redis
+pyecharts
+fake-useragent
+parsel
